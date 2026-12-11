@@ -1,0 +1,9 @@
+{
+  "name": "kitlab-uleam",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"},
+  "optionalDependencies": {"firebase-admin": "^13.0.0"}
+}

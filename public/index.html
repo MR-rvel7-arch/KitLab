@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KitLab ULEAM</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wide bar"><a class="brand" href="/">KitLab <span>ULEAM</span></a><span id="storage"></span></div></header>
+<main class="wide">
+<section class="hero">
+<div><p class="eyebrow">LABORATORIO DE ELECTRÓNICA</p><h1>Reserva y préstamo<br>de kits</h1><p>Consulta el inventario, elige un turno y registra las devoluciones.</p></div>
+<img src="/kit.jpg" alt="Ilustración de un kit de electrónica con placa y protoboard">
+</section>
+<div class="profile"><div><strong>Perfil de demostración</strong><p>Cambia de perfil para simular el flujo completo.</p></div>
+<label>Perfil activo <select id="rol"><option value="estudiante">Estudiante</option><option value="encargado">Encargado</option><option value="administrador">Administrador</option></select></label></div>
+<p id="aviso" role="status" aria-live="polite" hidden></p>
+<nav aria-label="Secciones"><button type="button" data-view="catalogo">Inventario</button><button type="button" data-view="prestamos">Préstamos</button></nav>
+<section id="panel" aria-busy="true"><p>Cargando datos…</p></section>
+</main>
+</body>
+</html>
